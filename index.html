@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naija Bites | Delicious Nigerian Meals Delivered Fast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <div class="brand">Naija Bites</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#cart">Cart</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="badge">Fresh Kitchen, Fast Delivery</p>
+        <h1>Delicious Nigerian Meals Delivered Fast</h1>
+        <p>Order your favorites in minutes. Hot, authentic, and made with care.</p>
+        <a href="#menu" class="btn-primary">Order Now</a>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section container">
+      <div class="section-header">
+        <h2>Menu</h2>
+        <p>Pick from our best-loved categories.</p>
+      </div>
+
+      <div class="menu-category">
+        <h3>Rice Dishes</h3>
+        <div class="menu-grid">
+          <article class="menu-item" data-id="jollof-chicken" data-name="Jollof Rice & Chicken" data-price="4500">
+            <img src="https://images.unsplash.com/photo-1626500155535-9f89f6d514f6?auto=format&fit=crop&w=800&q=80" alt="Jollof rice and chicken" />
+            <div class="menu-item-content">
+              <h4>Jollof Rice & Chicken</h4>
+              <p class="price">N4,500</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-id="fried-rice-turkey" data-name="Fried Rice & Turkey" data-price="5000">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" alt="Fried rice and turkey" />
+            <div class="menu-item-content">
+              <h4>Fried Rice & Turkey</h4>
+              <p class="price">N5,000</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <h3>Swallow</h3>
+        <div class="menu-grid">
+          <article class="menu-item" data-id="pounded-yam-egusi" data-name="Pounded Yam & Egusi" data-price="4200">
+            <img src="https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=800&q=80" alt="Pounded yam and egusi" />
+            <div class="menu-item-content">
+              <h4>Pounded Yam & Egusi</h4>
+              <p class="price">N4,200</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-id="amala-gbegiri" data-name="Amala & Gbegiri" data-price="4000">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80" alt="Amala and gbegiri" />
+            <div class="menu-item-content">
+              <h4>Amala & Gbegiri</h4>
+              <p class="price">N4,000</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="menu-category">
+        <h3>Drinks</h3>
+        <div class="menu-grid">
+          <article class="menu-item" data-id="zobo" data-name="Zobo" data-price="1200">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=800&q=80" alt="Glass of zobo" />
+            <div class="menu-item-content">
+              <h4>Zobo</h4>
+              <p class="price">N1,200</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+
+          <article class="menu-item" data-id="chapman" data-name="Chapman" data-price="1800">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=800&q=80" alt="Chapman drink" />
+            <div class="menu-item-content">
+              <h4>Chapman</h4>
+              <p class="price">N1,800</p>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cart" class="cart-section container">
+      <div class="section-header">
+        <h2>Your Cart</h2>
+        <p>Update quantities and place your order.</p>
+      </div>
+
+      <div class="cart-layout">
+        <div class="cart-card">
+          <ul id="cart-items"></ul>
+
+          <div class="cart-summary">
+            <p><span>Items</span><strong id="items-count">0</strong></p>
+            <p><span>Subtotal</span><strong id="cart-subtotal">N0</strong></p>
+            <p><span>Delivery</span><strong id="cart-delivery">N0</strong></p>
+            <p class="grand-total"><span>Total</span><strong id="cart-total">N0</strong></p>
+          </div>
+
+          <button id="clear-cart" class="btn-outline">Clear Cart</button>
+        </div>
+
+        <form id="order-form" class="order-form" novalidate>
+          <h3>Delivery Details</h3>
+          <label for="customer-name">Full Name</label>
+          <input id="customer-name" name="name" type="text" required />
+
+          <label for="customer-phone">Phone Number</label>
+          <input id="customer-phone" name="phone" type="tel" required />
+
+          <label for="customer-address">Delivery Address</label>
+          <textarea id="customer-address" name="address" rows="3" required></textarea>
+
+          <label for="customer-note">Order Note (Optional)</label>
+          <textarea id="customer-note" name="note" rows="2"></textarea>
+
+          <button type="submit" class="btn-primary order-btn">Place Order</button>
+          <button type="button" id="whatsapp-order" class="btn-whatsapp order-btn">Send to WhatsApp</button>
+          <p class="helper-text">Set your restaurant WhatsApp number in <code>script.js</code>.</p>
+          <p id="order-message" class="order-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
